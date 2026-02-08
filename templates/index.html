@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <div class="logo">
+                <div class="avatar">
+                    <img src="{{ url_for('static', filename='img/avatar.jpg') }}" alt="Václav Benda">
+                </div>
+                <div class="name">Václav Benda</div>
+            </div>
+        </header>
+    <section id="title">
+        <h1>Junior Python Developer</h1>
+        <p>Momentálně pracuji na vlastních projektech a zlepšuji se v psaní čistého a srozumitelného kódu.</p>
+        <p>Hledám první juniorní pozici nebo stáž, kde se můžu dál rozvíjet.</p>
+    </section>
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Morse Code</h3>
+            <ul>
+                <li>Jednoduchý překladač Morseovy abecedy z příkazového řádku</li>
+                <li><a href="https://github.com/VaclavBenda/morse-code_translator" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+        </div>
+    </section>
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Python (základy až mírně pokročilé)</li>
+            <li>CLI aplikace (input/output, logika)</li>
+            <li>Základy OOP (classes, methods)</li>
+            <li>Práce se soubory (read/write)</li>
+            <li>Flask – základy (routing, templates)</li>
+            <li>HTML & CSS – základní layout</li>
+            <li>Git & GitHub (repozitáře, commit)</li>
+            <li>Pandas (základy práce s daty)</li>
+            <li>Requests & práce s REST API</li>
+
+        </ul>
+    </section>
+    <section id="about">
+        <h2>About me</h2>
+        <p> Jsem junior Python developer, který se dále učí skrze praktické projekty (100 Days of Code – Python).
+            Zaměřuji se na psaní přehledného a udržovatelného kódu a postupně rozšiřuji své znalosti v programování.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact me</h2>
+        <ul>
+            <li>Email: <a href="mailto:vasked33@gmail.com">vasked33@gmail.com</a></li>
+            <li>GitHub: <a href="https://github.com/VaclavBenda" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+    </section>
+        <footer>© 2026 Vaclav</footer>
+    </main>
+
+</body>
+
+</html>
